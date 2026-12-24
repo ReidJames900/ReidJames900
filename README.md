@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey folks, I'm ReidJames900 ⌨️
 
-<!--
-**ReidJames900/ReidJames900** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher. Hello, world.
 
-Here are some ideas to get you started:
+### Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Linux
+- automation
+- CSS
+
+### Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+### A few things about me
+
+- 📍 Based in Osaka
+- 🎯 Interested in Linux and automation
+- 🔭 Currently building a notes app
+
+### These days
+
+- 🧪 Exploring developer tooling
+- 🔨 Building a Rust rewrite of something
+- 📍 Around Osaka
+
+_That's all for now — have a great day._
